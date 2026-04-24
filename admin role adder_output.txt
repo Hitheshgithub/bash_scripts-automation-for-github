@@ -1,0 +1,866 @@
+W64 /c/code
+$ ./add_admin_for_topic_repos.sh
+Repos to process: 307
+Updating roles for repo: tr/checkpoint_akkadia
+  INFO: You don't have admin on tr/checkpoint_akkadia or cannot access it. Skipping.
+Updating roles for repo: tr/cp-jenkins-pipeline
+  INFO: You don't have admin on tr/cp-jenkins-pipeline or cannot access it. Skipping.
+Updating roles for repo: tr/cp_json_publisher
+  INFO: You don't have admin on tr/cp_json_publisher or cannot access it. Skipping.
+Updating roles for repo: tr/cp_spellcheck_service
+  INFO: You don't have admin on tr/cp_spellcheck_service or cannot access it. Skipping.
+Updating roles for repo: tr/cp_public_search_service
+  INFO: You don't have admin on tr/cp_public_search_service or cannot access it. Skipping.
+Updating roles for repo: tr/cp_calendar_service
+  INFO: You don't have admin on tr/cp_calendar_service or cannot access it. Skipping.
+Updating roles for repo: tr/cp_edge_ui
+  INFO: You don't have admin on tr/cp_edge_ui or cannot access it. Skipping.
+Updating roles for repo: tr/cp_bento_request_log_etl
+  INFO: You don't have admin on tr/cp_bento_request_log_etl or cannot access it. Skipping.
+Updating roles for repo: tr/cp_autosuggest_recommender
+  INFO: You don't have admin on tr/cp_autosuggest_recommender or cannot access it. Skipping.
+Updating roles for repo: tr/cp_web_app_delete
+  INFO: You don't have admin on tr/cp_web_app_delete or cannot access it. Skipping.
+Updating roles for repo: tr/cp_jenkins-pipeline-library
+  INFO: You don't have admin on tr/cp_jenkins-pipeline-library or cannot access it. Skipping.
+Updating roles for repo: tr/cp_jeknins_libraries
+  INFO: You don't have admin on tr/cp_jeknins_libraries or cannot access it. Skipping.
+Updating roles for repo: tr/cp_ansible-consul-old
+  INFO: You don't have admin on tr/cp_ansible-consul-old or cannot access it. Skipping.
+Updating roles for repo: tr/trta_product_simplification_tool
+  INFO: You don't have admin on tr/trta_product_simplification_tool or cannot access it. Skipping.
+Updating roles for repo: tr/cp_custom-checkstyle-checks
+  INFO: You don't have admin on tr/cp_custom-checkstyle-checks or cannot access it. Skipping.
+Updating roles for repo: tr/cp_akkadia-pipeline
+  INFO: You don't have admin on tr/cp_akkadia-pipeline or cannot access it. Skipping.
+Updating roles for repo: tr/cp_ansible
+  INFO: You don't have admin on tr/cp_ansible or cannot access it. Skipping.
+Updating roles for repo: tr/cp_ansible-config-server
+  INFO: You don't have admin on tr/cp_ansible-config-server or cannot access it. Skipping.
+Updating roles for repo: tr/cp_ansible-cpa-app
+  INFO: You don't have admin on tr/cp_ansible-cpa-app or cannot access it. Skipping.
+Updating roles for repo: tr/cp_ansible-cpa-app-amznl2
+  INFO: You don't have admin on tr/cp_ansible-cpa-app-amznl2 or cannot access it. Skipping.
+Updating roles for repo: tr/cp_ansible-cpa-app-amznl2-gp3
+  INFO: You don't have admin on tr/cp_ansible-cpa-app-amznl2-gp3 or cannot access it. Skipping.
+Updating roles for repo: tr/cp_ansible-cp-logs-to-s3
+  INFO: You don't have admin on tr/cp_ansible-cp-logs-to-s3 or cannot access it. Skipping.
+Updating roles for repo: tr/cp_ansible-intuitive-search-app
+  INFO: You don't have admin on tr/cp_ansible-intuitive-search-app or cannot access it. Skipping.
+Updating roles for repo: tr/cp_ansible-jenkins
+  INFO: You don't have admin on tr/cp_ansible-jenkins or cannot access it. Skipping.
+Updating roles for repo: tr/cp_ansible-jenkins-latest
+  INFO: You don't have admin on tr/cp_ansible-jenkins-latest or cannot access it. Skipping.
+Updating roles for repo: tr/cp_ansible-jenkins-slave
+  INFO: You don't have admin on tr/cp_ansible-jenkins-slave or cannot access it. Skipping.
+Updating roles for repo: tr/cp_ansible-nginx-server
+  INFO: You don't have admin on tr/cp_ansible-nginx-server or cannot access it. Skipping.
+Updating roles for repo: tr/cp_ansible-sonar
+  INFO: You don't have admin on tr/cp_ansible-sonar or cannot access it. Skipping.
+Updating roles for repo: tr/cp_ansible-springboot
+  INFO: You don't have admin on tr/cp_ansible-springboot or cannot access it. Skipping.
+Updating roles for repo: tr/cp_ansible-springconfigserver
+  INFO: You don't have admin on tr/cp_ansible-springconfigserver or cannot access it. Skipping.
+Updating roles for repo: tr/cp_aws-kms-key-roles
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_aws-role-secops
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_aws-trusted-advisor-report
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_check_legacy
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_checkmk
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_deploy
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_publishing-automation
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_seeder
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_cicd-git2s3
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_cloudwatch-logs-set-retention
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_cobbler
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_ami-bake-trigger
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_api-synthetic-tests
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_aws
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_chartpardoc
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_devops-portal
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_ecr-image-scan
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_jenkins
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_jenkins-notifier
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_nginx-config
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_taskcat
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_trta-elk-poc
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_wiki
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_devops-release
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_datadog-integrations
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_dev-dashboard-tools
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_devops-dsl
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_ec2-ami-aged-report
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_elastalert
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_flyway-demo
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_gitlab-runner-amibuilder
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_log-to-s3
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_mkdocs
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_mongodb
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_pex-flask-poc
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_postgresql
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_product_config_validator
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_python-iam-role-util
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_python-kms-key-tool
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_python-spring-config-crypto
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_rabbitmq
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_reporting
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_securecrt
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_ssl
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_tfs-work-items
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_unused-config-server
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_xml_generator
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_sample-config-server-repo
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_sample-cpui-test-app
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_ansible-cpa-app-amznl2-1
+  INFO: You don't have admin on tr/cp_ansible-cpa-app-amznl2-1 or cannot access it. Skipping.
+Updating roles for repo: tr/cp_ansible-consul
+  INFO: You don't have admin on tr/cp_ansible-consul or cannot access it. Skipping.
+Updating roles for repo: tr/cp_sample-cp-ui
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_aws-1
+  INFO: You don't have admin on tr/cp_aws-1 or cannot access it. Skipping.
+Updating roles for repo: tr/cp_autosuggest-loader-poc
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_calendar-service-poc
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_web-app
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_doc-conversion
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_ansible-cpa-app-amznl3
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_web-app-dbchange
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_search-autocomplete
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_news-processing-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_trta-search
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_folder-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_history-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_news-api
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/a200172_cp-cloud-iac_poc
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_newsletter-subscription-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_usage-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_updates-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_notes-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_notifications-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_export-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_doc-recommendation-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/datadog-private-worker-releases
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_app_resources_iac
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_search-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_charts-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_toc-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_auth-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_admin-notification-ui
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_autosuggest-loader
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/a205159_cp-cloud-iac-poc
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_tools-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/a205159_cp-cicd-poc
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_calendar-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_feature-generation-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_user-profile-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_snapshots-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_metadata-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_login-ui
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_intuitive-search
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_edge-ui
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_doc-compare-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_search-rank-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_gdp-classifier
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_content-processing-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_cm-classifier
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_autosuggest-recommender
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_content-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_config-server
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_nginx-config.luke.houge
+  INFO: You don't have admin on tr/cp_nginx-config.luke.houge or cannot access it. Skipping.
+Updating roles for repo: tr/cp_automation-jdi
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_doc-recommendation-service.luke.houge
+  INFO: You don't have admin on tr/cp_doc-recommendation-service.luke.houge or cannot access it. Skipping.
+Updating roles for repo: tr/cp_log-extractor-ui
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_silver-data-glue-etl
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_tools-common
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_oracle-dba
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_personalize-interactions
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_trcpml
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_flyway-db-demo
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_user-logs
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_user-logs-mapred
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_continuous-learning-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_coresearch
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_coresearch-serialized
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_database
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_docrecs-personalize
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_docrecs-personalize-etl-step-functions
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_docrecs-personalize-step-functions
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_docrecs-personalize-usermetadata-importjob
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_docrecs-research
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_docrecs-semantic-similarity
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_gcm-web-app
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_setup-gcm-appserver
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_silver-data-commons
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_tam-orchestrator-lite
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_tam-qa
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_tam-reinit-tool
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_trta_query_formatter
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_fermi-common
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_qa-performance-test
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_service-performance-test
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_rest-testing-framework
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_trta-seach-test-automation
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_trta-search-performance-testing
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_cloud-sdk
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_config-management
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_developer-tools
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_elasticsearch
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_event-stream-client
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_libraries
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_logging-documentation
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_operation-logging
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_parent
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_pendo-apis
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_bad-link-report
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_content-service-client
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_document-client
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_link-client
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_metadata-client
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_answers-common
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_content-api-commons
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_ai-helper
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_api-performance-test
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_api-test
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_auth-authorizer-lambdaedge
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_auth-client
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_autosuggest-commons
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/a200172_cp-cloud-iac
+  INFO: You don't have admin on tr/a200172_cp-cloud-iac or cannot access it. Skipping.
+Updating roles for repo: tr/cp_docrecs-etl-createjob
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_docrecs-etl-createtrigger
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_docrecs-personalize-createcampaign
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_docrecs-personalize-createdataset
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_docrecs-personalize-createdatasetgroup
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/a200172_cp-cumulus
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/a200172_cp-rds-cloud-iac
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_docrecs-personalize-createdatasetimportjob
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_docrecs-personalize-create-eventtracker
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_docrecs-personalize-createschema
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_docrecs-personalize-createsolution
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_docrecs-personalize-createsolutionversion
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_docrecs-personalize-interactions
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_docrecs-personalize-itemmetadata-importjob
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_search-ingestion-lambda
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_search-toc-ingestion-lambda
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_search-toc-lambda
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_documentation-from-dennis
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_document-metadata-client
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_generate_tfsticket
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_json-web-token
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_linkmaster
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_miscellaneous
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_notify-sns
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_parent-pom
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_starter-client
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_starter-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_tam-client
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_product-admin-ui
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_tam-pipeline
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_usage-reports
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_usage-service-client
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_dms-client
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_dms-core
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_tam-parent-pom
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_ami-cleanup
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_bento_request-log-etl
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_browser_info-log-etl
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_charts-publisher
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_clean-akkadia-notes
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_comprehend-ner-job
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_comprehend-ner-publisher
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_content-publisher
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_extractive-summarization
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_feature-flag-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_html-publisher
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_json-publisher
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_tam
+  INFO: You don't have admin on tr/cp_tam or cannot access it. Skipping.
+Updating roles for repo: tr/checkpoint_datadog
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_log-dd
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_manifest-publisher
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_metadata-publisher
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_news-dataprep
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_news-status
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_news-user-filter-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_operation-log-etl
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_plain-text-publisher
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_platformdata-publisher
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_privacydata-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_product-logs-etl
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_public-search-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_request-log-etl
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_spellcheck-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_toc-publisher
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_usage-metrics-pendo
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_platform-config-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_tool-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_metadata-service.araks.shahbazyan
+  INFO: You don't have admin on tr/cp_metadata-service.araks.shahbazyan or cannot access it. Skipping.
+Updating roles for repo: tr/cp_tools-stream
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_speedlink-old
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_tam-runner
+Get "https://api.github.com/repos/tr/cp_tam-runner": read tcp 192.168.1.9:53038->20.207.73.85:443: wsarecv: An existing connection was forcibly closed by the remote host.
+  INFO: You don't have admin on tr/cp_tam-runner or cannot access it. Skipping.
+Updating roles for repo: tr/cp_ui-aws-performance-test
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_ui-synergy
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_speedlink
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_answers-regression-suite
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_autosuggest-recommender-client
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_search-auto-complete-data
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_doc-recommendation-service.araks.shahbazyan
+  INFO: You don't have admin on tr/cp_doc-recommendation-service.araks.shahbazyan or cannot access it. Skipping.
+Updating roles for repo: tr/cp_document-client.araks.shahbazyan
+  INFO: You don't have admin on tr/cp_document-client.araks.shahbazyan or cannot access it. Skipping.
+Updating roles for repo: tr/cp_trta-search.araks.shahbazyan
+  INFO: You don't have admin on tr/cp_trta-search.araks.shahbazyan or cannot access it. Skipping.
+Updating roles for repo: tr/cp_nginx-config-charles.xi
+  INFO: You don't have admin on tr/cp_nginx-config-charles.xi or cannot access it. Skipping.
+Updating roles for repo: tr/cp_spreadjs-export-service
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_surts-dtr-client
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_content-agent
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_tam-orchestrator
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/a200172_infrascheduler_tasks
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_ui
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_ui-performance-test
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_ui.araks.shahbazyan
+  INFO: You don't have admin on tr/cp_ui.araks.shahbazyan or cannot access it. Skipping.
+Updating roles for repo: tr/cp_ui.priya.gandhi
+  INFO: You don't have admin on tr/cp_ui.priya.gandhi or cannot access it. Skipping.
+Updating roles for repo: tr/a200172_cp-datadog-terraform
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_ui.abril.avalos
+  INFO: You don't have admin on tr/cp_ui.abril.avalos or cannot access it. Skipping.
+Updating roles for repo: tr/cp_ui.dipesh
+  INFO: You don't have admin on tr/cp_ui.dipesh or cannot access it. Skipping.
+Updating roles for repo: tr/cp_auth-service.dipesh
+  INFO: You don't have admin on tr/cp_auth-service.dipesh or cannot access it. Skipping.
+Updating roles for repo: tr/cp_auth-service.abril.avalos
+  INFO: You don't have admin on tr/cp_auth-service.abril.avalos or cannot access it. Skipping.
+Updating roles for repo: tr/cp_ui.maksim.paulenka
+  INFO: You don't have admin on tr/cp_ui.maksim.paulenka or cannot access it. Skipping.
+Updating roles for repo: tr/cpedge_rds-cloud-iac
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cpedge_cloud-iac
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_servicenow-change-creation
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/a208953_fedramp-cryptoservices
+  INFO: You don't have admin on tr/a208953_fedramp-cryptoservices or cannot access it. Skipping.
+Updating roles for repo: tr/cpedge_shared01-dbchange
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_jca-agent
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_lda-agent
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_link-destination-authority
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_doc-conversion.raunak.singh
+  INFO: You don't have admin on tr/cp_doc-conversion.raunak.singh or cannot access it. Skipping.
+Updating roles for repo: tr/cpedge_cobalt-cloud-iac
+  INFO: You don't have admin on tr/cpedge_cobalt-cloud-iac or cannot access it. Skipping.
+Updating roles for repo: tr/a200172_cp-cloudflare-terraform
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cpedge_cobalt-microservices-cumulus
+  INFO: You don't have admin on tr/cpedge_cobalt-microservices-cumulus or cannot access it. Skipping.
+Updating roles for repo: tr/cp_devops_caretaker-repo
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_nginx-config.yevgeniy.svalukhin
+  INFO: You don't have admin on tr/cp_nginx-config.yevgeniy.svalukhin or cannot access it. Skipping.
+Updating roles for repo: tr/cpedge_infra-scheduler-tasks
+  INFO: You don't have admin on tr/cpedge_infra-scheduler-tasks or cannot access it. Skipping.
+Updating roles for repo: tr/cpedge_microservices-cloud-iac
+  INFO: You don't have admin on tr/cpedge_microservices-cloud-iac or cannot access it. Skipping.
+Updating roles for repo: tr/cpedge_shared02-dbchange
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/cp_selfhosted-runners
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/CUAS_Edge_Regression
+  Granted admin to team checkpoint-us-devops-admin
+  Granted maintain to team checkpoint-us-devops
+Updating roles for repo: tr/a205159_checkpoint_lambda_layers
+  INFO: You don't have admin on tr/a205159_checkpoint_lambda_layers or cannot access it. Skipping.
+Updating roles for repo: tr/a209178_materia-datadog-terraform
+  INFO: You don't have admin on tr/a209178_materia-datadog-terraform or cannot access it. Skipping.
+Updating roles for repo: tr/cp_dynamodb_migration
+  INFO: You don't have admin on tr/cp_dynamodb_migration or cannot access it. Skipping.
+

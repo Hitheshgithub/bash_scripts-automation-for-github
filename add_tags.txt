@@ -1,0 +1,217 @@
+Got it. You want a simple, repeatable GitHub Actions workflow that reads your list of untagged AWS resources for asset IDs 205159 and 200172 and applies the required tags automatically.
+
+Below is a practical approach using:
+
+A CSV/TSV file in the repo (you pasted data; save it as a structured CSV/TSV).
+A small Python script using boto3 to tag resources based on their ARN and type.
+A GitHub Actions workflow to run it on demand or on a schedule.
+Use OIDC + IAM role to avoid long‑lived AWS keys.
+What we’ll tag From your sample, resources include:
+
+ECS tasks
+KMS keys
+Secrets Manager secrets
+RDS cluster referenced by a secret (if needed) We’ll focus on tagging the ARNs provided in the sheet. If the “missing tag” is tr:application-asset-insight-id, we will add that. You can add more mandatory tags in one place.
+Prepare the input file
+Save your pasted content into a CSV (or TSV) with clear headers. Minimal required columns:
+asset_id (e.g., 205159, 200172)
+arn (full ARN)
+service (e.g., ECS, KMS, Secrets Manager)
+Example CSV untagged_resources.csv: asset_id,service,arn 205159,ECS,arn:aws:ecs:us-east-1:401148645463:task/a205159-cp-internal-devops-requests/8d6a... 205159,KMS,arn:aws:kms:us-east-1:367379483300:key/40881ad7-2de3-4920-848b-45a55e29b283 205159,Secrets Manager,arn:aws:secretsmanager:us-east-1:401148645463:secret:a205159-cp-edge-dd-api-key-... 200172,Secrets Manager,arn:aws:secretsmanager:us-east-1:401148645463:secret:200172-cp-cdn-header-demo-use1-...
+Commit this to the repo under data/untagged_resources.csv.
+Decide your mandatory tags Define them in code or an extra JSON file. Example mandatory tags:
+tr:application-asset-insight-id = asset_id
+tr:business-unit = "Acctg Tax & Practice" (optional)
+tr:environment = "Production" | "Non-Production" (optional; you can include from the sheet if you add a column)
+Add any other ratified standard tags from your SharePoint policy.
+For simplicity we’ll at least add tr:application-asset-insight-id.
+
+Python script scripts/apply_tags.py
+Reads the CSV
+Filters only asset IDs 205159 and 200172
+Calls the right tagging API per service:
+Secrets Manager: tag_resource
+KMS: tag_resource
+ECS task: Tagging tasks typically via tag_resource on the ARN with ecs client
+Generic fallback: resourcegroupstaggingapi if supported for the resource
+Is idempotent: it will upsert tags.
+Code:
+
+#!/usr/bin/env python3
+import csv
+import os
+import sys
+import time
+from urllib.parse import urlparse
+
+import boto3
+from botocore.exceptions import ClientError
+
+MANDATORY_TAG_KEY = "tr:application-asset-insight-id"
+TARGET_ASSET_IDS = {"205159", "200172"}
+
+def tag_secretsmanager(arn, tags):
+    client = boto3.client("secretsmanager", region_name=arn.split(":")[3])
+    # Secrets Manager uses Tag as dict {Key,Value}
+    client.tag_resource(SecretId=arn, Tags=[{"Key": k, "Value": v} for k, v in tags.items()])
+
+def tag_kms(arn, tags):
+    client = boto3.client("kms", region_name=arn.split(":")[3])
+    # KMS tags as list of {TagKey, TagValue}
+    client.tag_resource(KeyId=arn, Tags=[{"TagKey": k, "TagValue": v} for k, v in tags.items()])
+
+def tag_ecs(arn, tags):
+    client = boto3.client("ecs", region_name=arn.split(":")[3])
+    client.tag_resource(resourceArn=arn, tags=[{"key": k, "value": v} for k, v in tags.items()])
+
+def tag_via_rgta(arn, tags):
+    # Resource Groups Tagging API works for many resources; not all.
+    client = boto3.client("resourcegroupstaggingapi", region_name=arn.split(":")[3])
+    client.tag_resources(ResourceARNList=[arn], Tags=tags)
+
+def tag_resource(service, arn, tags):
+    s = service.strip().lower()
+    try:
+        if s in ("secrets manager", "secretsmanager"):
+            tag_secretsmanager(arn, tags)
+        elif s == "kms":
+            tag_kms(arn, tags)
+        elif s == "ecs":
+            tag_ecs(arn, tags)
+        else:
+            # Fallback try RGTA
+            tag_via_rgta(arn, tags)
+        print(f"Tagged {arn} with {tags}")
+    except ClientError as e:
+        print(f"WARN: Direct tag failed for {arn} ({service}): {e}. Trying RGTA...")
+        try:
+            tag_via_rgta(arn, tags)
+            print(f"Tagged via RGTA {arn} with {tags}")
+        except ClientError as e2:
+            print(f"ERROR: Failed to tag {arn}: {e2}")
+            return False
+    return True
+
+def main():
+    input_csv = os.environ.get("INPUT_CSV", "data/untagged_resources.csv")
+    # Allow overriding the tag key/value via env if needed
+    tag_key = os.environ.get("TAG_KEY", MANDATORY_TAG_KEY)
+
+    total = 0
+    success = 0
+    with open(input_csv, newline="") as f:
+        reader = csv.DictReader(f)
+        for row in reader:
+            asset_id = str(row.get("asset_id", "")).strip()
+            arn = str(row.get("arn", "")).strip()
+            service = str(row.get("service", "")).strip()
+            if not arn or not asset_id or not service:
+                print(f"SKIP: Missing fields in row: {row}")
+                continue
+            if asset_id not in TARGET_ASSET_IDS:
+                continue
+            tags = {tag_key: asset_id}
+            ok = tag_resource(service, arn, tags)
+            total += 1
+            success += 1 if ok else 0
+
+    if total == 0:
+        print("No matching resources found to tag.")
+    print(f"Completed. Success {success}/{total}.")
+    # Exit non-zero if any failures
+    if success < total:
+        sys.exit(1)
+
+if __name__ == "__main__":
+    main()
+
+Requirements file requirements.txt
+boto3==1.34.143
+botocore==1.34.143
+
+GitHub Actions workflow .github/workflows/apply-tags.yml
+Uses OIDC to assume an AWS IAM role that has permissions to tag KMS, Secrets Manager, ECS, and resourcegroupstaggingapi.
+Triggers manually or on a schedule.
+name: Apply Mandatory Tags
+
+on:
+  workflow_dispatch:
+    inputs:
+      input_csv:
+        description: Path to CSV file
+        required: false
+        default: data/untagged_resources.csv
+      tag_key:
+        description: Tag key to apply (default tr:application-asset-insight-id)
+        required: false
+        default: tr:application-asset-insight-id
+  schedule:
+    - cron: "0 3 * * 1" # Mondays 03:00 UTC
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  apply-tags:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configure AWS credentials (OIDC)
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::<ACCOUNT_ID>:role/<GithubOIDCRole-With-TaggingPerms>
+          aws-region: us-east-1
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run tagger
+        env:
+          INPUT_CSV: ${{ github.event.inputs.input_csv || 'data/untagged_resources.csv' }}
+          TAG_KEY: ${{ github.event.inputs.tag_key || 'tr:application-asset-insight-id' }}
+        run: |
+          python scripts/apply_tags.py
+
+IAM role and permissions Create an IAM role trusted by GitHub OIDC (aws-actions). Policy needs:
+secretsmanager:TagResource
+kms:TagResource
+ecs:TagResource
+tag:TagResources (for Resource Groups Tagging API) Optionally list-resource permissions if needed by your org’s SCPs.
+Example policy snippet:
+
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    { "Effect": "Allow", "Action": [
+        "secretsmanager:TagResource",
+        "kms:TagResource",
+        "ecs:TagResource",
+        "tag:TagResources"
+      ],
+      "Resource": "*"
+    }
+  ]
+}
+
+How to run
+Commit files.
+Open GitHub Actions > Apply Mandatory Tags > Run workflow.
+Optionally schedule runs. The script will only apply to asset IDs 205159 and 200172.
+Extending tags If you want to apply more tags from your sheet, add columns (e.g., environment, business_unit) and map them in the script:
+Build tags = {tag_key: asset_id, "tr:environment": row["environment"], ...} when present.
+Notes and caveats
+ECS tasks are ephemeral. Prefer tagging ECS services, task definitions, or the cluster if your governance requires that instead/in addition. The above will still tag task resources where supported.
+KMS tags require permissions and may have org SCP limits.
+For cross-account ARNs (you have multiple accounts), the assumed role must be valid in each account, or you need per-account roles and iterate by account. Simplest: create the same GithubOIDCRole-With-TaggingPerms in each target account and assume it per account. You can split the CSV by account or add an account_id column and loop in the workflow with a matrix strategy.
+If any resources are controlled by CloudFormation/Terraform, apply tags at source to avoid drift.
+If you share your preferred mandatory tag set and whether you want single- or multi-account execution, I can tailor the script and workflow to your exact columns and org setup.
